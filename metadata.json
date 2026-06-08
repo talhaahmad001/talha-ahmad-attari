@@ -1,0 +1,6 @@
+{
+  "name": "Sky Dash",
+  "description": "An endless runner on floating islands in the sky with dangerous weather, falling bridges and moving platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
